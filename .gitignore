@@ -1,0 +1,2 @@
+# Runtime state (kuma.db + monitor history) lives on the box; never committed.
+data/
